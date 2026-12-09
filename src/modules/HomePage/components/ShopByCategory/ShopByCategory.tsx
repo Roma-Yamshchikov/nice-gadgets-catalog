@@ -17,19 +17,19 @@ const CATEGORIES: Category[] = [
   {
     slug: 'phones',
     title: 'Mobile phones',
-    image: 'img/apple-iphone-14-pro-max.jpeg',
+    image: 'img/apple-iphone-14-pro-max.webp',
   },
 
   {
     slug: 'tablets',
     title: 'Tablets',
-    image: 'img/apple_ipad-pro.jpg',
+    image: 'img/apple_ipad-pro.webp',
   },
 
   {
     slug: 'accessories',
     title: 'Accessories',
-    image: 'img/Accessories.jpg',
+    image: 'img/Accessories.webp',
   },
 ];
 
