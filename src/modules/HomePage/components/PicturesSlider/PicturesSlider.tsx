@@ -103,6 +103,7 @@ export const PicturesSlider = () => {
                       src={image.square}
                       alt={image.alt}
                       className={styles.picturesSliderImage}
+                      {...{ fetchpriority: index === 0 ? 'high' : 'auto' }}
                     />
                   </picture>
                 </Link>
