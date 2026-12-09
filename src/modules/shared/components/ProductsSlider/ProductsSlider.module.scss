@@ -77,6 +77,10 @@
     flex: 0 0 212px;
     scroll-snap-align: start;
 
+    > * {
+      flex-grow: 1;
+    }
+
     @include on-tablet {
       flex-basis: 237px;
     }
