@@ -5,7 +5,7 @@ export const NotFoundPage = () => {
   return (
     <div className={styles.notFoundPage}>
       <img
-        src="img/page-not-found.png"
+        src="img/page-not-found.webp"
         alt=""
         className={styles.notFoundPageImage}
       />

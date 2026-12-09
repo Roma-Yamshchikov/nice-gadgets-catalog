@@ -41,7 +41,7 @@ export const CartPage = () => {
       {cartItems.length === 0 ? (
         <div className={styles.cartPageEmpty}>
           <img
-            src="img/cart-is-empty.png"
+            src="img/cart-is-empty.webp"
             alt=""
             className={styles.cartPageEmptyImage}
           />

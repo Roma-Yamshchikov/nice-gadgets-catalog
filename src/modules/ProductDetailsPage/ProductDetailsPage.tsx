@@ -73,7 +73,7 @@ export const ProductDetailsPage = () => {
     return (
       <div className={styles.productDetailsNotFound}>
         <img
-          src="img/product-not-found.png"
+          src="img/product-not-found.webp"
           alt=""
           className={styles.productDetailsNotFoundImage}
         />
