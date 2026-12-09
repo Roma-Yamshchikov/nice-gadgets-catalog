@@ -27,6 +27,7 @@ export const ProductCard: React.FC<Props> = ({ product, hideDiscount }) => {
           src={product.image}
           alt={product.name}
           className={styles.productCardImage}
+          loading="lazy"
         />
       </Link>
 
