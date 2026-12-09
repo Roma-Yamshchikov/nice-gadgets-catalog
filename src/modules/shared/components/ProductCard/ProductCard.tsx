@@ -75,6 +75,8 @@ export const ProductCard: React.FC<Props> = ({ product, hideDiscount }) => {
             [styles.productCardFavoriteButtonActive]: isFavorite,
           })}
           type="button"
+          aria-label={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
+          aria-pressed={isFavorite}
           onClick={() => toggleFavorite(product)}
         >
           <span
