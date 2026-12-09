@@ -16,7 +16,7 @@ export const ThemeToggle = () => {
     <div className={styles.themeToggle}>
       <button
         type="button"
-        aria-label="Darck theme"
+        aria-label="Dark theme"
         aria-pressed={theme === 'dark'}
         onClick={() => setTheme('dark')}
         className={classNames(styles.themeToggleButton, {
