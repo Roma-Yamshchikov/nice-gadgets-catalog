@@ -8,31 +8,37 @@ const IMAGE_BANNER = [
     wide: 'img/banner-1.jpg',
     square: 'img/banner-1-mobile.jpg',
     link: '/phones',
+    alt: 'Shop phones',
   },
   {
     wide: 'img/banner-2.jpg',
     square: 'img/banner-2-mobile.jpg',
     link: '/accessories',
+    alt: 'Shop accessories',
   },
   {
     wide: 'img/banner-3.jpg',
     square: 'img/banner-3-mobile.jpg',
     link: '/phones',
+    alt: 'Shop phones',
   },
   {
     wide: 'img/banner-4.jpg',
     square: 'img/banner-4-mobile.jpg',
     link: '/tablets',
+    alt: 'Shop tablets',
   },
   {
     wide: 'img/banner-5.jpg',
     square: 'img/banner-5-mobile.jpg',
     link: '/phones',
+    alt: 'Shop phones',
   },
   {
     wide: 'img/banner-6.jpg',
     square: 'img/banner-6-mobile.jpg',
     link: '/accessories',
+    alt: 'Shop accessories',
   },
 ];
 
@@ -95,7 +101,7 @@ export const PicturesSlider = () => {
                     <source media="(min-width: 640px)" srcSet={image.wide} />
                     <img
                       src={image.square}
-                      alt=""
+                      alt={image.alt}
                       className={styles.picturesSliderImage}
                     />
                   </picture>
