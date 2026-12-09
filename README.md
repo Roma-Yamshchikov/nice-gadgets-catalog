@@ -34,7 +34,7 @@ Welcome to **Nice Gadgets**, an online store for phones, tablets and accessories
 
 ## Performance & Accessibility
 
-PageSpeed Insights (mobile): **100 / 100 / 100 / 100**
+PageSpeed Insights: **99 / 100 / 100 / 100** (mobile), **100 / 100 / 100 / 100** (desktop)
 
 What I did to improve it:
 
